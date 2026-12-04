@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ResQNet DZ - شبكة اتصالات مجتمعية مستقلة لطلب النجدة في المناطق الريفية والنائية">
+<title>ResQNet DZ | شبكة الأمان المجتمعي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="animated-bg"><span class="gradient-sphere sphere-1"></span><span class="gradient-sphere sphere-2"></span><span class="gradient-sphere sphere-3"></span></div>
+<div class="floating-particles" id="particles"></div>
+<nav class="main-navbar">
+ <div class="nav-container">
+  <a class="nav-logo" href="index.html"><span class="logo-mark"><i class="fa-solid fa-tower-broadcast"></i></span><span>ResQNet <b>DZ</b></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"><i class="fa-solid fa-bars"></i></button>
+  <div class="nav-links" id="navLinks">
+   <a class="nav-link active" href="#home"><i class="fa-solid fa-house"></i> الرئيسية</a>
+   <a class="nav-link" href="#challenge"><i class="fa-solid fa-circle-exclamation"></i> المشكلة</a>
+   <a class="nav-link" href="#solution"><i class="fa-solid fa-shield-heart"></i> الحل</a>
+   <a class="nav-link" href="#architecture"><i class="fa-solid fa-diagram-project"></i> كيف تعمل</a>
+   <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-gauge-high"></i> لوحة تجريبية</a>
+   <a class="nav-link" href="#contact"><i class="fa-solid fa-envelope"></i> تواصل</a>
+  </div>
+  <a class="nav-cta" href="#solution"><i class="fa-solid fa-arrow-left"></i> اكتشف المشروع</a>
+ </div>
+</nav>
+
+<main>
+<section class="hero-section" id="home">
+ <div class="hero-copy" data-aos="fade-up">
+  <div class="eyebrow"><span class="live-dot"></span> مشروع ابتكاري قيد الدراسة والتطوير <span class="eyebrow-line"></span></div>
+  <h1>عندما تنقطع الشبكة،<br><span>لا يجب أن ينقطع الأمل.</span></h1>
+  <p class="hero-lead">ResQNet DZ شبكة اتصالات مجتمعية مستقلة تهدف إلى تمكين سكان المناطق الريفية والنائية من إرسال نداء استغاثة، حتى عندما لا تتوفر لديهم هواتف أو تغطية شبكية.</p>
+  <div class="hero-actions">
+   <a class="btn-primary" href="#solution"><i class="fa-solid fa-compass"></i> اكتشف كيف يعمل</a>
+   <a class="btn-outline" href="dashboard.html"><i class="fa-solid fa-chart-line"></i> شاهد النموذج التجريبي</a>
+  </div>
+  <div class="hero-trust"><span><i class="fa-solid fa-location-dot"></i> انطلاقة أولية: ولاية الجلفة</span><span><i class="fa-solid fa-satellite-dish"></i> اتصال محلي عبر LoRa</span></div>
+ </div>
+ <div class="hero-visual" data-aos="zoom-in">
+  <div class="visual-glow"></div>
+  <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+  <div class="hero-scene">
+   <div class="scene-stars"></div>
+   <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+   <div class="village">
+    <div class="house house-a"><i class="fa-solid fa-house"></i></div><div class="house house-b"><i class="fa-solid fa-house"></i></div><div class="house house-c"><i class="fa-solid fa-house"></i></div>
+   </div>
+   <div class="signal-tower"><div class="tower-top"><i class="fa-solid fa-tower-broadcast"></i></div><span></span><span></span><span></span></div>
+   <div class="signal-wave wave-a"></div><div class="signal-wave wave-b"></div><div class="signal-wave wave-c"></div>
+   <div class="scene-label"><span class="live-dot"></span> COMMUNITY SOS NETWORK <small>شبكة استغاثة مجتمعية</small></div>
+  </div>
+  <div class="floating-chip chip-top"><i class="fa-solid fa-solar-panel"></i><span>طاقة شمسية<small>استقلالية الطاقة</small></span></div>
+  <div class="floating-chip chip-bottom"><i class="fa-solid fa-tower-broadcast"></i><span>LoRa Network<small>اتصال محلي منخفض الطاقة</small></span></div>
+ </div>
+</section>
+
+<section class="stats-grid content-width" data-aos="fade-up">
+ <article class="stat-card"><div class="stat-icon"><i class="fa-solid fa-house-signal"></i></div><strong>محطات SOS</strong><span>نقاط استغاثة عمومية</span></article>
+ <article class="stat-card"><div class="stat-icon"><i class="fa-solid fa-tower-broadcast"></i></div><strong>شبكة LoRa</strong><span>لنقل رسائل قصيرة</span></article>
+ <article class="stat-card"><div class="stat-icon"><i class="fa-solid fa-solar-panel"></i></div><strong>طاقة مستقلة</strong><span>ألواح شمسية وبطارية</span></article>
+ <article class="stat-card"><div class="stat-icon"><i class="fa-solid fa-map-location-dot"></i></div><strong>الجلفة أولاً</strong><span>نقطة انطلاق للتحقق الميداني</span></article>
+</section>
+
+<section class="section content-width" id="challenge">
+ <div class="section-heading" data-aos="fade-up"><span class="section-kicker">THE CHALLENGE</span><h2>ليست كل القرى متصلة،<br><em>وليست كل العائلات تملك هاتفاً.</em></h2><p>في بعض المناطق النائية قد يواجه الشخص حالة طارئة دون وسيلة سهلة لطلب المساعدة، بسبب ضعف التغطية أو عدم توفر هاتف لدى الشخص المحتاج.</p></div>
+ <div class="features-grid">
+  <article class="feature-card" data-aos="fade-up"><div class="feature-icon"><i class="fa-solid fa-signal"></i></div><h3>ضعف أو غياب التغطية</h3><p>قد لا تصل شبكات الهاتف المحمول إلى بعض المناطق أو تكون الخدمة غير مستقرة.</p></article>
+  <article class="feature-card" data-aos="fade-up" data-aos-delay="100"><div class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></div><h3>عدم توفر هاتف</h3><p>قد لا يمتلك كل فرد هاتفاً أو رصيداً أو القدرة على استخدام التطبيقات وقت الطوارئ.</p></article>
+  <article class="feature-card" data-aos="fade-up" data-aos-delay="200"><div class="feature-icon"><i class="fa-solid fa-clock"></i></div><h3>صعوبة طلب المساعدة</h3><p>قد يؤدي غياب وسيلة اتصال قريبة إلى تأخر إيصال المعلومة إلى الجهات المعنية.</p></article>
+ </div>
+</section>
+
+<section class="section solution-section" id="solution">
+ <div class="content-width solution-layout">
+  <div class="solution-copy" data-aos="fade-left"><span class="section-kicker">OUR APPROACH</span><h2>حل قريب من الناس،<br><em>ومصمم لواقع المناطق النائية.</em></h2><p>يقترح ResQNet DZ تركيب محطات استغاثة ثابتة في نقاط عامة يسهل الوصول إليها. عند الضغط على زر SOS، ترسل المحطة رسالة قصيرة تتضمن معرّفها وموقعها المسجل عبر شبكة لاسلكية محلية، ثم تُمرر الرسالة إلى بوابة اتصال ومركز متابعة عند توفر وصلة خارجية مناسبة.</p><a class="text-link" href="#architecture">تعرّف على بنية النظام <i class="fa-solid fa-arrow-left"></i></a></div>
+  <div class="solution-cards" data-aos="fade-right">
+   <div class="mini-feature"><span><i class="fa-solid fa-house-chimney"></i></span><div><b>محطة استغاثة عامة</b><small>زر واضح، ضوء ومؤشر تأكيد</small></div></div>
+   <div class="mini-feature"><span><i class="fa-solid fa-solar-panel"></i></span><div><b>طاقة شمسية وبطارية</b><small>لتقليل الاعتماد على الشبكة الكهربائية</small></div></div>
+   <div class="mini-feature"><span><i class="fa-solid fa-tower-broadcast"></i></span><div><b>اتصال LoRa محلي</b><small>لنقل حزم بيانات ورسائل قصيرة</small></div></div>
+   <div class="mini-feature"><span><i class="fa-solid fa-display"></i></span><div><b>لوحة متابعة مركزية</b><small>لعرض التنبيهات وحالة المحطات</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section content-width" id="architecture">
+ <div class="section-heading" data-aos="fade-up"><span class="section-kicker">HOW IT WORKS</span><h2>من زر الاستغاثة<br><em>إلى وصول التنبيه.</em></h2><p>تصور أولي لمسار الرسالة داخل الشبكة.</p></div>
+ <div class="flow-grid" data-aos="fade-up">
+  <div class="flow-step"><div class="flow-icon"><i class="fa-solid fa-hand-pointer"></i></div><b>01 · طلب النجدة</b><p>يضغط الشخص على زر SOS في المحطة.</p></div>
+  <div class="flow-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+  <div class="flow-step"><div class="flow-icon"><i class="fa-solid fa-tower-broadcast"></i></div><b>02 · إرسال LoRa</b><p>تُرسل المحطة رسالة قصيرة بمعرّفها وموقعها المسجل.</p></div>
+  <div class="flow-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+  <div class="flow-step"><div class="flow-icon"><i class="fa-solid fa-network-wired"></i></div><b>03 · بوابة الاتصال</b><p>تستقبل الرسالة وتستخدم وصلة خارجية متاحة لإيصالها.</p></div>
+  <div class="flow-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+  <div class="flow-step"><div class="flow-icon"><i class="fa-solid fa-headset"></i></div><b>04 · مركز المتابعة</b><p>يظهر التنبيه للجهة المخولة لمراجعته والتصرف وفق اتفاق رسمي.</p></div>
+ </div>
+ <div class="important-note"><i class="fa-solid fa-circle-info"></i><p><b>ملاحظة تقنية مهمة:</b> شبكة LoRa المحلية وحدها لا توصل التنبيه إلى مركز بعيد أو إلى الحماية المدنية. يلزم وجود بوابة مرتبطة بوصلة خارجية فعلية مثل الإنترنت أو وصلة مناسبة أخرى. كما أن LoRa مخصصة للبيانات القصيرة وليست لنقل المكالمات الصوتية أو الفيديو.</p></div>
+</section>
+
+<section class="section technology-section">
+ <div class="content-width">
+  <div class="section-heading" data-aos="fade-up"><span class="section-kicker">TECHNOLOGY & TRUST</span><h2>تقنيات بسيطة،<br><em>ضمن منظومة مدروسة.</em></h2></div>
+  <div class="tech-grid">
+   <article class="tech-card" data-aos="fade-up"><i class="fa-solid fa-microchip"></i><h3>وحدات تحكم مدمجة</h3><p>مثل ESP32 لمعالجة طلب الاستغاثة وإدارة المحطة.</p></article>
+   <article class="tech-card" data-aos="fade-up"><i class="fa-solid fa-tower-broadcast"></i><h3>وحدات LoRa</h3><p>لنقل رسائل قصيرة بين المحطات والبوابة وفق بروتوكول يتم تطويره واختباره.</p></article>
+   <article class="tech-card" data-aos="fade-up"><i class="fa-solid fa-solar-panel"></i><h3>نظام طاقة مستقل</h3><p>ألواح شمسية وبطارية مع مراقبة مستوى الطاقة.</p></article>
+   <article class="tech-card" data-aos="fade-up"><i class="fa-solid fa-laptop"></i><h3>منصة متابعة</h3><p>لعرض التنبيهات وسجل الأحداث وحالة المحطات والاتصال.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section roadmap-section content-width">
+ <div class="section-heading" data-aos="fade-up"><span class="section-kicker">DEVELOPMENT ROADMAP</span><h2>من الفكرة إلى<br><em>تجربة ميدانية مسؤولة.</em></h2></div>
+ <div class="roadmap">
+  <div class="road-step"><span>01</span><div><b>دراسة الحاجة</b><p>جمع آراء سكان المناطق المستهدفة وتحديد نقاط التركيب المحتملة.</p></div></div>
+  <div class="road-step"><span>02</span><div><b>بناء نموذج أولي</b><p>اختبار ثلاث محطات وبوابة اتصال ولوحة متابعة أولية.</p></div></div>
+  <div class="road-step"><span>03</span><div><b>اختبارات تقنية وميدانية</b><p>قياس مدى الاتصال ونجاح تسليم الرسائل وزمن وصولها واستقلالية الطاقة.</p></div></div>
+  <div class="road-step"><span>04</span><div><b>تجربة تجريبية بشراكات</b><p>التنسيق مع الجهات المحلية والمختصة قبل أي استخدام تشغيلي للطوارئ.</p></div></div>
+ </div>
+</section>
+
+<section class="contact-section content-width" id="contact" data-aos="zoom-in">
+ <div class="contact-orb"><i class="fa-solid fa-heart-pulse"></i></div>
+ <span class="section-kicker">LET'S BUILD SAFER COMMUNITIES</span>
+ <h2>كل قرية تستحق وسيلة<br><em>لطلب المساعدة.</em></h2>
+ <p>ResQNet DZ مشروع قيد الدراسة والتطوير. نرحب بآراء الأساتذة والطلبة وسكان المناطق الريفية والجهات المهتمة للمساهمة في تقييم الفكرة وتحسينها.</p>
+<a class="btn-primary"
+   href="https://t.me/Water_Bubble"
+   target="_blank"
+   rel="noopener noreferrer">
+    <i class="fa-brands fa-telegram"></i>
+    تواصل حول المشروع
+</a>
+</section>
+</main>
+<footer><div class="footer-logo"><i class="fa-solid fa-tower-broadcast"></i> ResQNet DZ</div><p>شبكة أمان مجتمعي للمناطق الريفية والنائية</p><small>© 2026 ResQNet DZ · Concept under study & development</small></footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script src="script.js"></script>
+</body></html>
